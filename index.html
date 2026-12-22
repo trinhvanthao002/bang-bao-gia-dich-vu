@@ -109,14 +109,14 @@
             <span class="total-amount" id="total">0đ</span>
         </div>
 
-        <a href="https://ngrok-free.dev" target="_blank" class="btn-chat">
+        <a id="link-chat" href="#" target="_blank" class="btn-chat">
             💬 CHAT TRỢ LÝ AI BÁO GIÁ & ĐẶT LỊCH NGAY
         </a>
 
         <div class="section-title">3. Liên Hệ Trực Tiếp Kỹ Thuật Viên</div>
         
         <div class="contact-grid">
-            <a href="https://zalo.me" target="_blank" class="btn-zalo">
+            <a id="link-zalo" href="#" target="_blank" class="btn-zalo">
                 💬 Zalo: 0914.522.675
             </a>
             <a href="tel:0914522675" class="btn-call">
@@ -124,7 +124,7 @@
             </a>
         </div>
 
-        <a href="https://facebook.com" target="_blank" class="btn-fb">
+        <a id="link-fb" href="#" target="_blank" class="btn-fb">
             📘 Nhắn Tin Qua Facebook Cá Nhân
         </a>
 
@@ -135,6 +135,10 @@
     </div>
 
     <script>
+        document.getElementById('link-chat').href = 'https://' + 'kindness-concave-spectator.ngrok-free.dev' + '/webhook/2d072155-e35f-498b-8e16-aafcfa24c435/chat';
+        document.getElementById('link-zalo').href = 'https://' + 'zalo.me' + '/0914522675';
+        document.getElementById('link-fb').href = '' + 'https://facebook.com' + '/trinhvanthao002';
+
         function calcTotal() {
             let sum = 0;
             let hasRange = false;
