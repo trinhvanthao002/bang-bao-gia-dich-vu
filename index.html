@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dịch Vụ Sửa Chữa Máy Tính Online Từ Xa & Tận Nhà KV HCM</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        body { background: #dcfce7; color: #14532d; padding: 16px; display: flex; justify-content: center; }
+        .container { max-width: 560px; width: 100%; background: #bbf7d0; border-radius: 18px; padding: 24px; border: 2px solid #22c55e; box-shadow: 0 12px 30px rgba(21, 128, 61, 0.18); }
+        .header { text-align: center; margin-bottom: 22px; border-bottom: 2px solid #86efac; padding-bottom: 18px; }
+        .badge { display: inline-block; background: #fee2e2; color: #dc2626; padding: 5px 14px; border-radius: 20px; font-size: 12px; font-weight: 800; margin-bottom: 10px; border: 1px solid #fca5a5; }
+        h1 { color: #14532d; font-size: 22px; font-weight: 800; line-height: 1.35; letter-spacing: 0.3px; }
+        .subtitle { color: #166534; font-size: 14px; margin-top: 8px; font-weight: 600; }
+        .section-title { color: #dc2626; font-size: 14px; font-weight: 800; margin: 22px 0 10px; text-transform: uppercase; letter-spacing: 0.5px; border-left: 4px solid #15803d; padding-left: 10px; }
+        .item { display: flex; justify-content: space-between; align-items: center; background: #ecfdf5; padding: 14px; border-radius: 12px; margin-bottom: 10px; border: 1.5px solid #4ade80; cursor: pointer; transition: 0.2s; }
+        .item:hover { border-color: #15803d; background: #d1fae5; }
+        .item:has(input:checked) { border-color: #15803d; background: #86efac; }
+        .item-left { display: flex; align-items: flex-start; gap: 12px; padding-right: 10px; }
+        .item-left input[type="checkbox"] { width: 19px; height: 19px; margin-top: 2px; accent-color: #dc2626; cursor: pointer; }
+        .item-name { font-weight: 700; font-size: 15px; color: #052e16; }
+        .item-desc { font-size: 12.5px; color: #166534; margin-top: 3px; line-height: 1.4; }
+        .price { font-weight: 800; color: #dc2626; font-size: 15.5px; white-space: nowrap; text-align: right; }
+        .price small { display: block; font-size: 11px; color: #15803d; font-weight: 700; }
+        .total-box { background: #ecfdf5; border: 2px dashed #15803d; border-radius: 12px; padding: 16px; margin-top: 20px; display: flex; justify-content: space-between; align-items: center; }
+        .total-label { font-size: 15px; font-weight: 700; color: #14532d; }
+        .total-amount { font-size: 23px; font-weight: 800; color: #dc2626; }
+        .btn-chat { display: block; width: 100%; background: linear-gradient(90deg, #16a34a, #15803d); color: #ffffff; text-align: center; padding: 16px; border-radius: 12px; text-decoration: none; font-weight: 800; font-size: 16px; margin-top: 16px; box-shadow: 0 6px 18px rgba(21, 128, 61, 0.35); }
+        .btn-chat:hover { opacity: 0.95; }
+        .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 10px; }
+        .btn-zalo { display: block; background: #0284c7; color: #ffffff; text-align: center; padding: 13px 8px; border-radius: 12px; text-decoration: none; font-weight: 800; font-size: 14px; box-shadow: 0 4px 12px rgba(2, 132, 199, 0.25); }
+        .btn-zalo:hover { background: #0369a1; }
+        .btn-call { display: block; background: #dc2626; color: #ffffff; text-align: center; padding: 13px 8px; border-radius: 12px; text-decoration: none; font-weight: 800; font-size: 14px; box-shadow: 0 4px 12px rgba(220, 38, 38, 0.25); }
+        .btn-call:hover { background: #b91c1c; }
+        .btn-fb { display: block; width: 100%; background: #1e40af; color: #ffffff; text-align: center; padding: 13px; border-radius: 12px; text-decoration: none; font-weight: 700; font-size: 14px; margin-top: 10px; }
+        .btn-fb:hover { background: #1e3a8a; }
+        .footer { text-align: center; font-size: 12px; color: #166534; margin-top: 18px; line-height: 1.6; font-weight: 600; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="badge">HỖ TRỢ 24/7 • NHANH CHÓNG • UY TÍN</div>
+            <h1>💻 DỊCH VỤ SỬA CHỮA MÁY TÍNH ONLINE TỪ XA & TẬN NHÀ KV HCM</h1>
+            <p class="subtitle">Bảng giá dịch vụ minh bạch • Tick chọn để ước tính chi phí</p>
+        </div>
+
+        <div class="section-title">1. Dịch vụ Từ Xa qua UltraViewer</div>
+        
+        <label class="item">
+            <div class="item-left">
+                <input type="checkbox" value="150000" onchange="calcTotal()">
+                <div>
+                    <div class="item-name">Cài Windows 10 / 11 (No Soft)</div>
+                    <div class="item-desc">Bản Win sạch mượt mà, đầy đủ driver chuẩn, chưa bao gồm phần mềm.</div>
+                </div>
+            </div>
+            <div class="price">150.000đ</div>
+        </label>
+
+        <label class="item">
+            <div class="item-left">
+                <input type="checkbox" value="50000" data-range="1" onchange="calcTotal()">
+                <div>
+                    <div class="item-name">Cài Phần Mềm Theo Yêu Cầu</div>
+                    <div class="item-desc">Office, Photoshop, AI, Premiere, AutoCAD, SPSS... tùy độ khó phần mềm.</div>
+                </div>
+            </div>
+            <div class="price">50k – 150k<small>tùy độ khó</small></div>
+        </label>
+
+        <label class="item">
+            <div class="item-left">
+                <input type="checkbox" value="100000" onchange="calcTotal()">
+                <div>
+                    <div class="item-name">Sửa Lỗi Vặt, Dọn Rác & Tối Ưu Máy</div>
+                    <div class="item-desc">Fix lỗi Win, dọn rác hệ thống, xử lý máy chạy chậm, lỗi mạng/máy in.</div>
+                </div>
+            </div>
+            <div class="price">100.000đ</div>
+        </label>
+
+        <div class="section-title">2. Dịch vụ Tận Nhà Khu Vực TP.HCM</div>
+
+        <label class="item">
+            <div class="item-left">
+                <input type="checkbox" value="200000" data-range="1" onchange="calcTotal()">
+                <div>
+                    <div class="item-name">Cài Windows Tận Nơi TP.HCM</div>
+                    <div class="item-desc">Có mặt tận nhà kiểm tra và cài đặt, giá tùy theo khoảng cách khu vực.</div>
+                </div>
+            </div>
+            <div class="price">200k – 250k<small>tùy vị trí</small></div>
+        </label>
+
+        <label class="item">
+            <div class="item-left">
+                <input type="checkbox" value="200000" onchange="calcTotal()">
+                <div>
+                    <div class="item-name">Vệ Sinh Máy + Tra Keo Tản Nhiệt Tận Nhà</div>
+                    <div class="item-desc">Tháo vệ sinh sạch bụi quạt tản nhiệt, tra keo xịn giúp máy mát và êm.</div>
+                </div>
+            </div>
+            <div class="price">200.000đ</div>
+        </label>
+
+        <div class="total-box">
+            <span class="total-label">Tổng chi phí dự kiến:</span>
+            <span class="total-amount" id="total">0đ</span>
+        </div>
+
+        <a href="https://ngrok-free.dev" target="_blank" class="btn-chat">
+            💬 CHAT TRỢ LÝ AI BÁO GIÁ & ĐẶT LỊCH NGAY
+        </a>
+
+        <div class="section-title">3. Liên Hệ Trực Tiếp Kỹ Thuật Viên</div>
+        
+        <div class="contact-grid">
+            <a href="https://zalo.me" target="_blank" class="btn-zalo">
+                💬 Zalo: 0914.522.675
+            </a>
+            <a href="tel:0914522675" class="btn-call">
+                📞 Gọi: 0914.522.675
+            </a>
+        </div>
+
+        <a href="https://facebook.com" target="_blank" class="btn-fb">
+            📘 Nhắn Tin Qua Facebook Cá Nhân
+        </a>
+
+        <div class="footer">
+            Hotline / Zalo hỗ trợ 24/7: <strong>0914.522.675</strong><br>
+            Cam kết bảo hành sau cài đặt • Làm việc cả buổi tối & cuối tuần
+        </div>
+    </div>
+
+    <script>
+        function calcTotal() {
+            let sum = 0;
+            let hasRange = false;
+            document.querySelectorAll('input[type="checkbox"]:checked').forEach(cb => {
+                sum += parseInt(cb.value);
+                if (cb.dataset.range === "1") hasRange = true;
+            });
+            let prefix = (sum > 0 && hasRange) ? "Từ " : "";
+            document.getElementById('total').innerText = prefix + sum.toLocaleString('vi-VN') + 'đ';
+        }
+    </script>
+</body>
+</html>
